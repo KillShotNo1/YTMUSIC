@@ -1,0 +1,29 @@
+# Build artifacts
+**/bin/
+**/obj/
+**/publish/
+Setup/
+Setup.zip
+InstallerOut/
+*.pdb
+*.xml
+
+# Release installers (attach them to the GitHub release instead; GitHub
+# rejects files over 100 MB)
+/YTMusic_Setup.exe
+/rust/dist/
+/rust/installer/target/
+
+# Local credentials
+.gh_token
+
+# Large, non-source dependencies (downloaded, not tracked)
+deps/
+WebView2Runtime/
+
+# IDE / OS
+.vs/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
