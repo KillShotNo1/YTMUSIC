@@ -72,7 +72,6 @@ rust/                     Rust + CEF application, launcher and installer
   installer/              Self-extracting setup / uninstaller
   dist/YouTubeMusic_Setup.exe  Release installer copy
 pack/build_installer.ps1  Builds YTMusic_Setup.exe
-legacy/                   Old C# implementation and legacy packaging files (not built)
 logo.png                  YTMusic logo
 ytmusic.ico               Application / shortcut icon
 ```

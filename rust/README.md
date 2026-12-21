@@ -127,7 +127,6 @@ build.ps1          build and packaging script
 ## Notes
 
 - CEF writes no log file (no `data\chrome_debug.log`); debug logging exists only in development builds.
-- The old C# version was moved to `legacy\`; building and packaging use the Rust sources.
 
 ## License
 

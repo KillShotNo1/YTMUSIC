@@ -1,8 +1,0 @@
-Copy-Item -Path 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\rust\target\debug\chrome_100_percent.pak' -Destination 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\packaging\chrome_100_percent.pak'
-Copy-Item -Path 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\rust\target\debug\chrome_200_percent.pak' -Destination 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\packaging\chrome_200_percent.pak'
-Copy-Item -Path 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\rust\target\debug\resources.pak' -Destination 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\packaging\resources.pak'
-Copy-Item -Path 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\rust\target\debug\libcef.dll' -Destination 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\packaging\libcef.dll'
-Copy-Item -Path 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\rust\target\debug\v8_context_snapshot.bin' -Destination 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\packaging\v8_context_snapshot.bin'
-Copy-Item -Path 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\rust\target\debug\dxcompiler_47.dll' -Destination 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\packaging\dxcompiler_47.dll'
-Copy-Item -Path 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\rust\target\debug\icudtl.dat' -Destination 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\packaging\icudtl.dat'
-Copy-Item -Path 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\rust\target\debug\d3dcompiler_47.dll' -Destination 'C:\Users\Ali Emir\Desktop\YtMusic_fixed\packaging\d3dcompiler_47.dll'
